@@ -504,3 +504,9 @@ giving users peace of mind that what they have will continue to be forever, but 
 
 Therefore, I'm not worried about "not having a contingency plan" or "not having any additional maintainers", because the license _is_ the contingency plan.<br/>
 It's not a fallback either. It's the best contingency plan there can be.
+
+<br/>
+
+## What is the best device to install Valetudo on?
+
+Information about supported devices can be found in the [Buying Supported Robots Guide](https://valetudo.cloud/pages/general/buying-supported-robots/)
